@@ -11,7 +11,7 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
-  "homepage": "https://yourusername.github.io/todo-list",
+  "homepage": "https://amanyelfawey.github.io/todo-list-app",
   "dependencies": {
     "bootstrap": "^5.3.8",
     "react": "^19.1.1",

@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/todo-list/',
+  base: '/todo-list-app/',
   build: {
     outDir: 'dist',
     assetsDir: 'assets',
